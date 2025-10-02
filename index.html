@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Yadav | Software Developer</title>
+    <script>window.tailwind={config:{darkMode:'class'}};</script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .project-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800 bg-gray-50 dark:text-gray-100 dark:bg-gray-900">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white dark:bg-gray-800 shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-indigo-600">AY</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Home</a>
+                    <a href="#about" class="text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition">About</a>
+                    <a href="#skills" class="text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Skills</a>
+                    <a href="#projects" class="text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Projects</a>
+                    <a href="#contact" class="text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Contact</a>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <button id="menu-btn" class="md:hidden text-gray-700 dark:text-gray-200">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden fixed inset-0 bg-white dark:bg-gray-900 z-40 pt-16">
+        <div class="flex flex-col items-center space-y-8 py-8">
+            <a href="#home" class="text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 text-lg transition">Home</a>
+            <a href="#about" class="text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 text-lg transition">About</a>
+            <a href="#skills" class="text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 text-lg transition">Skills</a>
+            <a href="#projects" class="text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 text-lg transition">Projects</a>
+            <a href="#contact" class="text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 text-lg transition">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg text-white min-h-screen flex items-center pt-16" id="vanta-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6">Hi, I'm <span class="text-indigo-300">Aditya Yadav</span></h1>
+                    
+                    <h2 class="text-2xl md:text-3xl font-medium mb-8 text-indigo-200">I am a <span class="typed" data-typed-items="Developer, Designer, Freelancer, Software Engineer"></span></h2>
+                    <p class="text-lg mb-8 text-gray-300 max-w-lg">I build exceptional digital experiences with modern technologies and clean code.</p>
+                    <div class="flex space-x-4">
+                        <a href="#contact" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-lg font-medium transition">Get In Touch</a>
+                        <a href="#projects" class="border border-indigo-600 text-indigo-400 hover:bg-indigo-600 hover:text-white px-6 py-3 rounded-lg font-medium transition">View Work</a>
+                    </div>
+                </div>
+                <div data-aos="fade-left" class="flex justify-center">
+                    <div class="relative">
+                        <div class="absolute -inset-4 bg-indigo-600 rounded-full opacity-20 blur-md"></div>
+                        <img src="images/image.jpg" alt="Developer" class="relative rounded-full w-64 h-64 md:w-80 md:h-80 object-cover border-4 border-indigo-500">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 dark:text-gray-100 mb-4">About Me</h2>
+                <div class="w-20 h-1 bg-indigo-600 dark:bg-indigo-400 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-semibold text-gray-800 dark:text-gray-100 mb-6">Who I Am</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6">I’m final-year B.Tech student specializing in Artificial Intelligence and Machine Learning. With a strong foundation in software engineering and hands-on experience in building real-world AI and web applications, I enjoy solving problems through code and creating solutions that make technology more accessible.</p>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6">Over the past few years, I’ve developed Android apps with Core Java, built intelligent chatbots with Python and cloud technologies, and contributed to web projects using Django and modern front-end tools. I’ve also explored areas like data analytics, digital image analysis, and project management to round out my technical and professional skills.</p>
+                    <p class="text-gray-600 dark:text-gray-400 mb-8">I thrive in collaborative environments where creativity meets problem-solving, and I’m eager to contribute to projects that push the boundaries of innovation. Beyond coding, I value discipline, teamwork, and continuous learning—qualities that drive me to keep improving and exploring new technologies.</p>
+                    <a href="./ADITYA RESUME.pdf" download="Aditya_Yadav_Resume.pdf" class="inline-flex items-center text-indigo-600 dark:text-indigo-400 font-medium">
+                        Download Resume (PDF)
+                        <i data-feather="download" class="ml-2 w-5 h-5"></i>
+                    </a>
+                </div>
+                <div data-aos="fade-left">
+                    <div class="bg-gray-50 dark:bg-gray-800 p-8 rounded-xl shadow-sm">
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="flex items-center">
+                                <div class="bg-indigo-100 dark:bg-indigo-200 p-3 rounded-full mr-4">
+                                    <i data-feather="code" class="text-indigo-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 dark:text-gray-100">1+ Years</h4>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm">Experience</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="bg-indigo-100 dark:bg-indigo-200 p-3 rounded-full mr-4">
+                                    <i data-feather="briefcase" class="text-indigo-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 dark:text-gray-100">10+ Projects</h4>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm">Completed</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="bg-indigo-100 dark:bg-indigo-200 p-3 rounded-full mr-4">
+                                    <i data-feather="users" class="text-indigo-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 dark:text-gray-100">30+ Certifications</h4>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm">Completed</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="bg-indigo-100 dark:bg-indigo-200 p-3 rounded-full mr-4">
+                                    <i data-feather="award" class="text-indigo-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 dark:text-gray-100">10+ Awards</h4>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm">Recognitions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50 dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 dark:text-gray-100 mb-4">My Skills</h2>
+                <div class="w-20 h-1 bg-indigo-600 dark:bg-indigo-400 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                <div data-aos="fade-up" data-aos-delay="100" class="skill-card bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300 ease-in-out">
+                    <div class="flex flex-col items-center">
+                        <div class="bg-indigo-100 dark:bg-indigo-200 p-4 rounded-full mb-4">
+                            <i data-feather="code" class="text-indigo-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 dark:text-gray-100 mb-2">Python</h3>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-indigo-600 dark:bg-indigo-400 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200" class="skill-card bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300 ease-in-out">
+                    <div class="flex flex-col items-center">
+                        <div class="bg-indigo-100 dark:bg-indigo-200 p-4 rounded-full mb-4">
+                            <i data-feather="cpu" class="text-indigo-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 dark:text-gray-100 mb-2">React</h3>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-indigo-600 dark:bg-indigo-400 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300" class="skill-card bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300 ease-in-out">
+                    <div class="flex flex-col items-center">
+                        <div class="bg-indigo-100 dark:bg-indigo-200 p-4 rounded-full mb-4">
+                            <i data-feather="database" class="text-indigo-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 dark:text-gray-100 mb-2">Mongodb/MySQL</h3>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-indigo-600 dark:bg-indigo-400 h-2 rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="400" class="skill-card bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300 ease-in-out">
+                    <div class="flex flex-col items-center">
+                        <div class="bg-indigo-100 dark:bg-indigo-200 p-4 rounded-full mb-4">
+                            <i data-feather="layers" class="text-indigo-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 dark:text-gray-100 mb-2">AI/ML</h3>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-indigo-600 dark:bg-indigo-400 h-2 rounded-full" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="500" class="skill-card bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300 ease-in-out">
+                    <div class="flex flex-col items-center">
+                        <div class="bg-indigo-100 dark:bg-indigo-200 p-4 rounded-full mb-4">
+                            <i data-feather="cloud" class="text-indigo-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 dark:text-gray-100 mb-2">AWS</h3>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-indigo-600 dark:bg-indigo-400 h-2 rounded-full" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="600" class="skill-card bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300 ease-in-out">
+                    <div class="flex flex-col items-center">
+                        <div class="bg-indigo-100 dark:bg-indigo-200 p-4 rounded-full mb-4">
+                            <i data-feather="github" class="text-indigo-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 dark:text-gray-100 mb-2">GitHub</h3>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-indigo-600 dark:bg-indigo-400 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 dark:text-gray-100 mb-4">Featured Projects</h2>
+                <div class="w-20 h-1 bg-indigo-600 dark:bg-indigo-400 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div data-aos="fade-up" data-aos-delay="100" class="project-card bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 ease-in-out">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/project1.png" alt="Project 1" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100 mb-2">Data Analysis Project for AirBNB</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">The project aims to address real-world challenges by focusing on analyzing Airbnb booking data and provides insights to help users make informed decisions.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-indigo-100 dark:bg-indigo-200 text-indigo-800 dark:text-indigo-400 text-xs px-3 py-1 rounded-full">Python</span>
+                            <span class="bg-indigo-100 dark:bg-indigo-200 text-indigo-800 dark:text-indigo-400 text-xs px-3 py-1 rounded-full">Pandas</span>
+                            <span class="bg-indigo-100 dark:bg-indigo-200 text-indigo-800 dark:text-indigo-400 text-xs px-3 py-1 rounded-full">Matplotlib</span>
+                            <span class="bg-indigo-100 dark:bg-indigo-200 text-indigo-800 dark:text-indigo-400 text-xs px-3 py-1 rounded-full">Seaborn</span>
+                        </div>
+                        <a href="https://aditya-yadav007.github.io/VOIS_AICTE_Oct2025_Aditya_Yadav/" class="text-indigo-600 dark:text-indigo-400 font-medium inline-flex items-center">
+                            View Project
+                            <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200" class="project-card bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 ease-in-out">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/project2.png" alt="Project 2" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100 mb-2">Twitter Sentiment Analysis Project</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">The project aims to address real-world challenges by focusing on analyzing Twitter data and provides insights to help users make the twitter posts.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-indigo-100 dark:bg-indigo-200 text-indigo-800 dark:text-indigo-400 text-xs px-3 py-1 rounded-full">Python</span>
+                            <span class="bg-indigo-100 dark:bg-indigo-200 text-indigo-800 dark:text-indigo-400 text-xs px-3 py-1 rounded-full">Pandas</span>
+                            <span class="bg-indigo-100 dark:bg-indigo-200 text-indigo-800 dark:text-indigo-400 text-xs px-3 py-1 rounded-full">Matplotlib</span>
+                            <span class="bg-indigo-100 dark:bg-indigo-200 text-indigo-800 dark:text-indigo-400 text-xs px-3 py-1 rounded-full">Scikit-learn</span>
+                        </div>
+                        <a href="https://aditya-yadav007-twitter-sentiment-analysis-app-hmewpp.streamlit.app" class="text-indigo-600 dark:text-indigo-400 font-medium inline-flex items-center">
+                            View Project
+                            <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300" class="project-card bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 ease-in-out">
+                    <div class="h-48 overflow-hidden">
+                        <img src="images/project3.png" alt="Project 3" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100 mb-2">Tic Tac Toe Game</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">A Tic Tac Toe game built using js and html and css.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-indigo-100 dark:bg-indigo-200 text-indigo-800 dark:text-indigo-400 text-xs px-3 py-1 rounded-full">HTML</span>
+                            <span class="bg-indigo-100 dark:bg-indigo-200 text-indigo-800 dark:text-indigo-400 text-xs px-3 py-1 rounded-full">CSS</span>
+                            <span class="bg-indigo-100 dark:bg-indigo-200 text-indigo-800 dark:text-indigo-400 text-xs px-3 py-1 rounded-full">JavaScript</span>
+                        </div>
+                        <a href="https://aditya-yadav007.github.io/myGame/" class="text-indigo-600 dark:text-indigo-400 font-medium inline-flex items-center">
+                            View Project
+                            <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12" data-aos="fade-up">
+                <a href="#" class="inline-flex items-center px-6 py-3 border border-indigo-600 dark:border-indigo-400 text-indigo-600 dark:text-indigo-400 rounded-lg font-medium hover:bg-indigo-600 dark:hover:bg-indigo-400 hover:text-white dark:hover:text-white transition">
+                    View All Projects
+                    <i data-feather="arrow-right" class="ml-2 w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50 dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 dark:text-gray-100 mb-4">Get In Touch</h2>
+                <div class="w-20 h-1 bg-indigo-600 dark:bg-indigo-400 mx-auto"></div>
+                <p class="text-gray-600 dark:text-gray-400 mt-6 max-w-2xl mx-auto">Have a project in mind or want to discuss potential opportunities? Feel free to reach out!</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 dark:text-gray-400 mb-1">Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-indigo-500 dark:focus:ring-indigo-400 focus:border-indigo-500 dark:focus:border-indigo-400 transition" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 dark:text-gray-400 mb-1">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-indigo-500 dark:focus:ring-indigo-400 focus:border-indigo-500 dark:focus:border-indigo-400 transition" placeholder="your.email@example.com">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 dark:text-gray-400 mb-1">Message</label>
+                            <textarea id="message" rows="5" class="w-full px-4 py-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-indigo-500 dark:focus:ring-indigo-400 focus:border-indigo-500 dark:focus:border-indigo-400 transition" placeholder="Your message"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-indigo-600 dark:bg-indigo-400 hover:bg-indigo-700 dark:hover:bg-indigo-500 text-white px-6 py-3 rounded-lg font-medium transition">Send Message</button>
+                    </form>
+                </div>
+                <div data-aos="fade-left">
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-sm">
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-indigo-100 dark:bg-indigo-200 p-3 rounded-full mr-4">
+                                    <i data-feather="mail" class="text-indigo-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 dark:text-gray-100">Email</h4>
+                                    <p class="text-gray-600 dark:text-gray-400">itsadityayadav35@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-indigo-100 dark:bg-indigo-200 p-3 rounded-full mr-4">
+                                    <i data-feather="phone" class="text-indigo-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 dark:text-gray-100">Phone</h4>
+                                    <p class="text-gray-600 dark:text-gray-400">+91 7267001135</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-indigo-100 dark:bg-indigo-200 p-3 rounded-full mr-4">
+                                    <i data-feather="map-pin" class="text-indigo-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 dark:text-gray-100">Location</h4>
+                                    <p class="text-gray-600 dark:text-gray-400">
+                                        Prayagraj Uttar Pradesh, IN</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <h4 class="font-semibold text-gray-800 dark:text-gray-100 mb-4">Connect with me</h4>
+                            <div class="flex space-x-4">
+                                <a href="https://github.com/Aditya-yadav007" class="bg-gray-100 dark:bg-gray-800 hover:bg-indigo-600 dark:hover:bg-indigo-400 p-3 rounded-full transition">
+                                    <i data-feather="github" class="w-5 h-5"></i>
+                                </a>
+                                <a href="#" class="bg-gray-100 dark:bg-gray-800 hover:bg-indigo-600 dark:hover:bg-indigo-400 p-3 rounded-full transition">
+                                    <i data-feather="twitter" class="w-5 h-5"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/aditya-yadav-aky/" class="bg-gray-100 dark:bg-gray-800 hover:bg-indigo-600 dark:hover:bg-indigo-400 p-3 rounded-full transition">
+                                    <i data-feather="linkedin" class="w-5 h-5"></i>
+                                </a>
+                                <a href="https://www.instagram.com/aky007aditya/?hl=en" class="bg-gray-100 dark:bg-gray-800 hover:bg-indigo-600 dark:hover:bg-indigo-400 p-3 rounded-full transition">
+                                    <i data-feather="instagram" class="w-5 h-5"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <span class="text-xl font-bold text-indigo-400">Aditya Yadav</span>
+                    <p class="text-gray-400 mt-2">Building digital experiences that matter.</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="https://github.com/Aditya-yadav007" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="github" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="twitter" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/aditya-yadav-aky/" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="linkedin" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.instagram.com/aky007aditya/?hl=en" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="instagram" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2023 Aditya Yadav. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Theme initialization based on user preference or system
+        (function() {
+            const stored = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (stored === 'dark' || (!stored && prefersDark)) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        })();
+
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+            feather.replace();
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Vanta.js background
+        VANTA.GLOBE({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x4f46e5,
+            backgroundColor: 0x0f172a,
+            size: 0.8
+        });
+
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Feather icons
+        feather.replace();
+
+        // Dark mode toggle removed; theme persists based on stored preference or system setting above.
+
+        // Initialize Typed.js for elements with class "typed"
+        document.querySelectorAll('.typed').forEach((el) => {
+            const items = el.getAttribute('data-typed-items');
+            if (!items) return;
+            const strings = items.split(',').map(s => s.trim());
+            new Typed(el, {
+                strings,
+                typeSpeed: 80,
+                backSpeed: 40,
+                backDelay: 1500,
+                loop: true,
+                showCursor: true,
+                cursorChar: '|'
+            });
+        });
+    </script>
+</body>
+</html>
